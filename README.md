@@ -6,6 +6,8 @@
 
 `Next.js 15` · `React 19` · `React Three Fiber` · `Three.js` · `TypeScript` · `Zustand`
 
+### [🌐 Live demo → solar-system-explorer-pearl.vercel.app](https://solar-system-explorer-pearl.vercel.app/)
+
 ```
 ✦ · ˚ · ✦ · ˚ · ✦ · ˚ · ✦ · ˚ · ✦ · ˚ · ✦
      ☀️  planets · 461 moons · rings · eclipses
